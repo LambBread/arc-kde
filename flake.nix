@@ -28,6 +28,7 @@
 
                         buildPhase = ''
                             sed -i "s/#412853/${black}/g" ./Kvantum/ArcDark/ArcDark.kvconfig
+                            sed -i "s/#2c123a/${black_alt}/g" ./Kvantum/ArcDark/ArcDark.kvconfig
                             sed -i "s/#9768b6/${magenta}/g" ./Kvantum/ArcDark/ArcDark.kvconfig
                             sed -i "s/#bc9ed0/${l_magenta}/g" ./Kvantum/ArcDark/ArcDark.kvconfig
                             sed -i "s/#ece3d5/${l_white}/g" ./Kvantum/ArcDark/ArcDark.kvconfig
